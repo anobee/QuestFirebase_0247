@@ -1,3 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">QuestFirebase_0247</string>
+    <string name="home_title">Data Siswa</string>
+    <string name="entry_title">Tambah Siswa</string>
+    <string name="detail_title">Detail Siswa</string>
+    <string name="edit_title">Edit Siswa</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_ya">Ya</string>
+    <string name="label_nama">Nama</string>
+    <string name="label_alamat">Alamat</string>
+    <string name="label_telepon">Telepon</string>
+    <string name="label_id">Id</string>
+    <string name="tambah_siswa">Tambah Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+    <string name="kembali">Kembali</string>
+    <string name="tidak_ada_data">Tidak ada data siswa</string>
+    <string name="gagal_memuat_data">Gagal memuat data</string>
+    <string name="gagal_memuat_detail">Gagal memuat detail data</string>
+    <string name="data_tidak_ditemukan">Data tidak ditemukan</string>
+    <string name="perhatian">Perhatian</string>
+    <string name="konfirmasi_hapus">Apakah Anda yakin ingin menghapus data ini?</string>
 </resources>
